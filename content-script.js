@@ -19,7 +19,7 @@ class CluelessAI {
     }
     
     initialize() {
-        console.log('Clueless AI content script initialized on:', window.location.href);
+        console.log('Aura Navigator content script initialized on:', window.location.href);
         
         // Add visual indicator that extension is active
         this.addExtensionIndicator();
@@ -465,7 +465,7 @@ class CluelessAI {
         
         // Add tour step
         this.currentTour.addStep({
-            title: '🤖 Clueless AI Found It!',
+            title: '🌟 Aura Navigator Found It!',
             text: `
                 <div class="clueless-ai-step-content">
                     <p><strong>Your request:</strong> "${originalRequest}"</p>
@@ -930,7 +930,7 @@ class CluelessAI {
         indicator.id = 'clueless-ai-indicator';
         indicator.className = 'clueless-ai-indicator';
         indicator.innerHTML = '🤖';
-        indicator.title = 'Clueless AI is ready to help!';
+        indicator.title = 'Aura Navigator is ready to help!';
         
         document.body.appendChild(indicator);
         

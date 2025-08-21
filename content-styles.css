@@ -1,22 +1,22 @@
-/* Custom styles for Clueless AI extension */
+/* Custom styles for Aura Navigator extension */
 
 /* Highlight effect for found elements */
 .clueless-ai-highlight {
     animation: clueless-ai-pulse 2s infinite;
-    box-shadow: 0 0 0 4px rgba(66, 165, 245, 0.5) !important;
+    box-shadow: 0 0 0 4px rgba(255, 140, 0, 0.5) !important;
     border-radius: 4px !important;
     transition: all 0.3s ease !important;
 }
 
 @keyframes clueless-ai-pulse {
     0% {
-        box-shadow: 0 0 0 0 rgba(66, 165, 245, 0.7);
+        box-shadow: 0 0 0 0 rgba(255, 140, 0, 0.7);
     }
     70% {
-        box-shadow: 0 0 0 10px rgba(66, 165, 245, 0);
+        box-shadow: 0 0 0 10px rgba(255, 140, 0, 0);
     }
     100% {
-        box-shadow: 0 0 0 0 rgba(66, 165, 245, 0);
+        box-shadow: 0 0 0 0 rgba(255, 140, 0, 0);
     }
 }
 
@@ -34,7 +34,7 @@
 
 /* Custom Shepherd.js step styling */
 .clueless-ai-step .shepherd-element {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ff7f00 0%, #ff9500 100%);
     color: white;
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
@@ -45,7 +45,7 @@
 /* Summary-specific styling */
 .clueless-ai-summary-step .shepherd-element {
     max-width: 500px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ff7f00 0%, #ff9500 100%);
 }
 
 .clueless-ai-summary-content {
@@ -132,7 +132,7 @@
 }
 
 .clueless-ai-step .shepherd-button {
-    background: #4CAF50;
+    background: #ff8c00;
     color: white;
     border: none;
     padding: 8px 16px;
@@ -145,16 +145,16 @@
 }
 
 .clueless-ai-step .shepherd-button:hover {
-    background: #45a049;
+    background: #ff7700;
     transform: translateY(-1px);
 }
 
 .clueless-ai-step .shepherd-button-secondary {
-    background: #f44336;
+    background: #cc5500;
 }
 
 .clueless-ai-step .shepherd-button-secondary:hover {
-    background: #da190b;
+    background: #aa4400;
 }
 
 .clueless-ai-step .shepherd-cancel-icon {
@@ -178,16 +178,16 @@
     z-index: 10000;
     min-width: 300px;
     max-width: 400px;
-    border-left: 4px solid #2196F3;
+    border-left: 4px solid #ff7f00;
     animation: slideInRight 0.3s ease;
 }
 
 .clueless-ai-notification.success {
-    border-left-color: #4CAF50;
+    border-left-color: #ff8c00;
 }
 
 .clueless-ai-notification.error {
-    border-left-color: #f44336;
+    border-left-color: #cc5500;
 }
 
 @keyframes slideInRight {
@@ -250,7 +250,7 @@
     right: 20px;
     width: 50px;
     height: 50px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ff7f00 0%, #ff9500 100%);
     border-radius: 50%;
     display: flex;
     align-items: center;

@@ -1,10 +1,18 @@
-# 🤖 Clueless AI - Smart Web Assistant
+# 🌟 Aura Navigator - Smart Web Assistant
 
-**An AI-powered 4. **Pin the extension** to your toolbar for easy access
+**An AI-powered browser extension that provides visual guidance and page summarization on any website**
+
+Aura Navigator is a revolutionary browser extension that transforms how users interact with websites by providing intelligent, visual guidance for any task and instant page summaries. Simply tell it what you're looking for, and it will find and highlight the relevant elements on any webpage with voice guidance and interactive tours. Get quick page summaries to understand content at a glance.
+
+## 🚀 Quick Start
+
+1. **Install** the extension (see installation guide below)
+2. **Visit any website** you want help with
+3. **Click the 🌟 extension icon** in your browser toolbar
 
 ## ⚙️ Configuration (Optional)
 
-Clueless AI works great out of the box, but you can enhance it with optional API integrations:
+Aura Navigator works great out of the box, but you can enhance it with optional API integrations:
 
 ### GROQ API (Optional - for advanced AI features)
 1. **Get a GROQ API key** from [console.groq.com](https://console.groq.com)
@@ -17,9 +25,7 @@ Clueless AI works great out of the box, but you can enhance it with optional API
 2. **Enter your API key** in the extension settings
 3. **Enhanced voice quality** for read-aloud features
 
-> **Note**: The extension works fully without any API keys - these are just for enhanced features!rowser extension that provides visual guidance and page summarization on any website**
-
-Clueless AI is a revolutionary browser extension that transforms how users interact with websites by providing intelligent, visual guidance for any task and instant page summaries. Simply tell it what you're looking for, and it will find and highlight the relevant elements on any webpage with voice guidance and interactive tours. Get quick page summaries to understand content at a glance.
+> **Note**: The extension works fully without any API keys - these are just for enhanced features!
 
 ## 🚀 Quick Start
 
@@ -93,7 +99,7 @@ Clueless AI is a revolutionary browser extension that transforms how users inter
 ## 🏗️ Project Structure
 
 ```
-clueless-ai/
+aura-navigator/
 ├── manifest.json          # Extension configuration (Manifest V3)
 ├── popup.html             # Extension popup interface with summary section
 ├── popup.js               # Popup logic, NLP processing, and summary display
@@ -200,7 +206,7 @@ This project demonstrates:
 
 ### Core Features Demo
 1. **Open any website** (e.g., GitHub, Amazon, Stack Overflow)
-2. **Click the Clueless AI extension**
+2. **Click the Aura Navigator extension**
 3. **Try different requests**:
    - "Find the search bar" → Highlights and guides to search functionality
    - "Help me login" → Finds and explains login options

@@ -7,7 +7,7 @@ class BackgroundController {
     initializeListeners() {
         // Handle extension installation
         chrome.runtime.onInstalled.addListener((details) => {
-            console.log('Clueless AI Extension installed:', details);
+            console.log('Aura Navigator Extension installed:', details);
             
             if (details.reason === 'install') {
                 // Show welcome notification
@@ -414,7 +414,7 @@ Respond only with JSON:`;
             chrome.notifications.create('welcome', {
                 type: 'basic',
                 iconUrl: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjQiIGZpbGw9IiM2NjdlZWEiLz4KPHN2ZyB4PSIxNiIgeT0iMTYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Im0xMiAyIDMuMDkgNi4yNkwyMSA9bC0yLjc5IDQuNzQuNjkgNi42OS01Ljc5LTMuMTNMMTAgMjBsLjY5LTYuNjlMMSA9bDUuOTEtLjc0TDEyIDJ6Ii8+Cjwvc3ZnPgo8L3N2Zz4K',
-                title: 'Welcome to Clueless AI!',
+                title: 'Welcome to Aura Navigator!',
                 message: 'Your smart web assistant is ready. Click the extension icon on any website to get started!'
             });
             

@@ -1,4 +1,4 @@
-# Clueless AI Extension - Page Summarization Feature
+# Aura Navigator Extension - Page Summarization Feature
 
 ## New Feature Added: Page Summarization
 
@@ -57,4 +57,4 @@ For an e-commerce page, you might see:
 - Audio synthesis integration
 - Error handling and user feedback
 
-This feature makes the Clueless AI extension even more helpful for users navigating unfamiliar websites!
+This feature makes the Aura Navigator extension even more helpful for users navigating unfamiliar websites!

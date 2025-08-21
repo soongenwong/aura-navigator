@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Clueless AI - Web Assistant",
+  "name": "Aura Navigator",
   "version": "1.0",
   "description": "AI-powered visual guidance for any website",
   "permissions": [
@@ -14,7 +14,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Clueless AI Assistant"
+    "default_title": "Aura Navigator"
   },
   "content_scripts": [
     {

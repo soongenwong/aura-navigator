@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Clueless AI Browser Extension - Quick Setup
-echo "🤖 Setting up Clueless AI Browser Extension..."
+# Aura Navigator Browser Extension - Quick Setup
+echo "🌟 Setting up Aura Navigator Browser Extension..."
 
 # Check if we're in the right directory
 if [ ! -f "manifest.json" ]; then
@@ -45,7 +45,7 @@ FILE_COUNT=$(ls -1 *.js *.css *.html *.json 2>/dev/null | wc -l)
 echo "📁 Extension contains $FILE_COUNT files"
 
 echo ""
-echo "🎉 Clueless AI Extension is ready!"
+echo "🎉 Aura Navigator Extension is ready!"
 echo ""
 echo "📋 Installation Instructions:"
 echo "1. Open Chrome and go to chrome://extensions/"
